@@ -7,7 +7,7 @@ An automated, self-configuring medical image segmentation pipeline utilizing **n
 ## 📁 Repository Structure
 
 ```
-Hippocampus_Segmentation/
+Hippocampus_Dataset_3D/
 ├── quick_demo.py              # 🚀 15-second one-command live showcase script
 ├── quick_demo_showcase.png    # 🖼️ High-resolution 4-panel visual segmentation result
 │
