@@ -1,0 +1,22 @@
+# Python virtual environment & bytecode
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Large raw datasets, preprocessed arrays and results (multi-gigabytes)
+nnUNet_raw/
+nnUNet_preprocessed/
+nnUNet_results/
+inputs/
+outputs/
+outputs_validation_fold0/
+viva_demo_output/
+viva_validation_inputs/
+Task04_Hippocampus/
+*.tar
+
+# OS artifacts
+.DS_Store
+Thumbs.db
