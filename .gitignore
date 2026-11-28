@@ -17,6 +17,12 @@ viva_validation_inputs/
 Task04_Hippocampus/
 *.tar
 
+# Private documentation & literature (keep locally, exclude from git)
+docs/
+**/docs/
+VIVA_PREPARATION_GUIDE.md
+*.pdf
+
 # OS artifacts
 .DS_Store
 Thumbs.db
